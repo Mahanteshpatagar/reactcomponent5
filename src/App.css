@@ -1,0 +1,84 @@
+.services-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+/* Section layout */
+.service-section {
+  display: flex;
+  gap: 40px;
+}
+
+/* Left text */
+.left {
+  width: 260px;
+}
+
+.left h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.left p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.left a {
+  font-size: 14px;
+  color: #0a66c2;
+  text-decoration: none;
+}
+
+/* Right grid */
+.right {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 24px;
+  flex: 1;
+}
+
+.right.five {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+/* Item */
+.service-item {
+  text-align: center;
+}
+
+.icon-box {
+  width: 64px;
+  height: 64px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  font-size: 28px;
+}
+
+.title {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.subtitle {
+  margin-top: 4px;
+  font-size: 12px;
+  color: green;
+}
+
+/* Divider */
+hr {
+  margin: 30px 0;
+  border: none;
+  border-top: 1px solid #e5e5e5;
+}
